@@ -134,17 +134,17 @@ Description: vltOS identity
 
 Package: vltos-shell
 Architecture: all
-Version: 0.1.0~vltos20261226
+Version: 0.1.0~vltos20261229.1733
 Priority: optional
 Section: misc
 Maintainer: vlT
 Depends: gnome-shell (>= 51~), gnome-shell (<< 52~), vltos-boot, vltos-release, vltos-quickshell, gjs, gir1.2-adw-1, gir1.2-soup-3.0, dconf-gsettings-backend, dconf-cli, iproute2
-Filename: pool/vltos-shell/vltos-shell_0.1.0~vltos20261226_all.deb
-Size: 2797896
-MD5sum: 62d88d508995edb69fc467d00aacceb1
-SHA1: 07645100f667329fa01ff899479f59e15a3e149a
-SHA256: c1e9c9be30532864cc18d3ca52fe9b9083fa7ceb0e4f4e352b05a32e3bdb95f4
-SHA512: 4f82a5cd5a39e21af7126f912aaeac79e0cc29178f65b8a4dd3b71f486f9c684de496186d1ec6b3999a29a32ad277cc4493c1a32f2081c7721f31739abb0898d
+Filename: pool/vltos-shell/vltos-shell_0.1.0~vltos20261229.1733_all.deb
+Size: 2798568
+MD5sum: 1eff884589765259fdce2ae0e7df12f9
+SHA1: 747075bb363028e16f28b4dc8500ad42e2400dd3
+SHA256: ae9c80409a73991f2b69dffd432fd4ba4f50d34f76d4c3fc1d9b8e94e51e9cb6
+SHA512: 79ba929a2126a21a1d3257af0a2bb53894065f3a29acfd360986041176ee2d7d683130d9db9423e8254876f6897f0920afbef5a57ffd87a0b6736b388fa8caf3
 Description: vltOS changes to GNOME Shell
  vltOS Shell: a single extension with the blurred notch top bar and the
  animated vltOS logo on the login and lock screens.
