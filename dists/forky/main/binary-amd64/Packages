@@ -1,0 +1,234 @@
+Package: vltos-about
+Architecture: all
+Version: 0.1.0~vltos20261226
+Priority: optional
+Section: misc
+Maintainer: vlT
+Depends: vltos-quickshell, vltos-release, fonts-inter, fonts-montserrat, libglib2.0-bin, gnome-shell
+Filename: pool/vltos-about/vltos-about_0.1.0~vltos20261226_all.deb
+Size: 13956
+MD5sum: 3efd63c21eee545b3c2241b950db8cc7
+SHA1: 78ddca387d8b21bbd057206c6ee9158bc119bd46
+SHA256: 685cd29b81b16ae2bc5f6b9e7cf720da084c3ee185f646142ba1d039e0d2b689
+SHA512: 50acdff9d2d64f30eafa6c767700532662c5a3c82678166333f1eeb0425d7a9e2c4da8ac926aee4d87963c0abfc171ed44fcf27c07acaa678eb4571087ca76b4
+Description: vltOS About page
+ Quickshell page with the animated vltOS logo, release data, plus the vltOS package list.
+
+Package: vltos-boot
+Architecture: all
+Version: 0.1.0~vltos20261226
+Priority: optional
+Section: misc
+Maintainer: vlT <noreply@vltos.local>
+Depends: plymouth, plymouth-label
+Filename: pool/vltos-boot/vltos-boot_0.1.0~vltos20261226_all.deb
+Size: 19639216
+MD5sum: a158e4d94504cd629feefec5c0a5d595
+SHA1: 86112dcb78cfe7c0934306bf614a55dd7d621343
+SHA256: e6cedc27385807273b57121513d6ed398145534bf59e8d1e40b186e714f8c5f2
+SHA512: 82a85fca6e0aed9ad85782690b289201bdc5621c727e4a8876e7a4e0509276803b11a9d7f8071187b93a6b03ad8d4ce968dc7a3c2d3bdd494dc3f9ff22df4108
+Description: vltOS boot screen
+ Tema Plymouth con il logo vltOS animato e uno spinner sottile, avvio silenzioso.
+
+Package: vltos-control-center
+Architecture: amd64
+Version: 51.1-2+vltos20261226
+Priority: optional
+Section: gnome
+Maintainer: vlT
+Depends: gnome-control-center (>= 1:51.1-2), gnome-control-center (<< 1:52~), vltos-about, vltos-monitor, libaccountsservice1 (>= 26.27.3), libadwaita-1-0 (>= 1.8~alpha), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcasilda-1.0 (>= 1.6.0), libcolord-gtk4-1t64 (>= 0.1.24), libcolord2 (>= 1.4.3), libcups2t64 (>= 1.7.0), libfontconfig1 (>= 2.12.6), libgcr-4-4 (>= 3.8.0), libgdk-pixbuf-2.0-0 (>= 2.30.1), libglib2.0-0t64 (>= 2.83.0), libgnome-bg-4-2t64 (>= 3.27.90), libgnome-bluetooth-ui-3.0-13 (>= 42~beta), libgnome-desktop-4-2t64 (>= 3.33.4), libgnome-qr-gtk-4-0 (>= 51~alpha), libgnutls30t64 (>= 3.7.0), libgoa-1.0-0b (>= 3.1.1), libgoa-backend-1.0-2 (>= 3.49.2), libgraphene-1.0-0 (>= 1.5.4), libgsound0t64 (>= 1.0.1), libgtk-4-1 (>= 4.23.1), libgtop-2.0-11 (>= 2.22.3), libgudev-1.0-0 (>= 146), libibus-1.0-5 (>= 1.5.2), libjson-glib-1.0-0 (>= 1.5.2), libkrb5-3 (>= 1.8+dfsg), libmalcontent-0-0 (>= 0.8.0), libmm-glib0 (>= 1.16.6), libnm0 (>= 1.52.0), libnma-gtk4-0 (>= 1.8.34), libpango-1.0-0 (>= 1.37.2), libpolkit-gobject-1-0 (>= 0.99), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libpwquality1 (>= 1.1.0), libsecret-1-0 (>= 0.7), libsmbclient0 (>= 2:4.0.3+dfsg1), libsoup-3.0-0 (>= 3.0.3), libudisks2-0 (>= 2.0.0), libupower-glib3 (>= 0.99.8), libwacom9 (>= 2.0.0), libxml2-16 (>= 2.14.1)
+Filename: pool/vltos-control-center/vltos-control-center_51.1-2+vltos20261226_amd64.deb
+Size: 1644028
+MD5sum: 335d388f8006ef95618d12ae4fc2d883
+SHA1: d113ad2cffd7bc942f2a55a7278faa8a36aabacc
+SHA256: 86f73bc9cc6276a3052110f0033e2a4c609e9fa3fabdf0d78e8a6670a068db43
+SHA512: 5aec9de893fc24407fea3a8672c9efe8c9442870812740ef52f45e45b248b28e642ef7234bd5e383ed89a55e656d9136b146f69a7efccfa4a6770afd5ccce578
+Description: GNOME Settings with the vltOS About page
+ Replaces the gnome-control-center executable with a build that embeds the
+ vltOS About page in the system panel.
+
+Package: vltos-desktop-base
+Architecture: all
+Version: 0.1.0~vltos20261224
+Priority: optional
+Section: x11
+Maintainer: vlT <noreply@vltos.local>
+Provides: desktop-base
+Conflicts: desktop-base
+Replaces: desktop-base
+Filename: pool/vltos-desktop-base/vltos-desktop-base_0.1.0~vltos20261224_all.deb
+Size: 928
+MD5sum: 6e726df270573d8511e59e03eb7c6711
+SHA1: b7e44916a63357a7e1b8df4639fbeffb297eaaa4
+SHA256: 1705fb9d327a0c5fc0b5cc131566de5d0f7572fd7107f94ba166ea11ed1f7ccf
+SHA512: fb775fed20cae046505034a3c2994573d06ff0ca406126fb941b1e4e4058f4b82ce86af8efa513f551416c535b1995508935616ba6e018d8420edeaba68d2d39
+Description: vltOS replacement for desktop-base
+ Satisfies the desktop-base dependency without Debian wallpapers and themes.
+
+Package: vltos-desktop
+Architecture: all
+Version: 0.1.0~vltos20261225
+Priority: optional
+Section: metapackages
+Maintainer: vlT <noreply@vltos.local>
+Depends: vltos-release, vltos-desktop-base, vltos-boot, vltos-theming, vltos-wallpapers, vltos-quickshell, vltos-about, vltos-monitor, vltos-updates, vltos-control-center, vltos-shell, vltos-terminal, sudo, locales, ca-certificates, curl, nano, firmware-linux, firmware-misc-nonfree, firmware-iwlwifi, firmware-realtek, firmware-atheros, firmware-brcm80211, wpasupplicant, rfkill, pciutils, usbutils, mesa-vulkan-drivers, gdm3, gnome-shell, gnome-session, gnome-control-center, gnome-settings-daemon, xwayland, nautilus, xdg-user-dirs, gvfs-backends, gvfs-fuse, udisks2, network-manager, network-manager-applet, glib-networking, pipewire-audio, wireplumber, bluez, bluez-obexd, gnome-bluetooth-3-common, gsettings-desktop-schemas, dconf-cli, fonts-cantarell, gnome-shell-extension-manager
+Conflicts: gnome-extensions-app
+Filename: pool/vltos-desktop/vltos-desktop_0.1.0~vltos20261225_all.deb
+Size: 1140
+MD5sum: 28c669b015a606b8a5c0916e4cc9bbbf
+SHA1: dd10e9221c0a9a645342852fae887c8af7690fc1
+SHA256: 93c5f6a2807b1f0412ed5cc9c24f1c73fd60b07fffc089ab3e4dad772e93bb7a
+SHA512: 49fc1f54d5f159675bbd30fc2e1796b3ae1d20b1b69ab661174314efcdc6e1f3a1019a3667911a69ebdc2936594dcbc1988a99b737c78d12b3c5fb5b656e8438
+Description: vltOS desktop
+ Metapacchetto con i pacchetti vltOS e le dipendenze obbligatorie del desktop.
+
+Package: vltos-monitor
+Architecture: all
+Version: 0.1.0~vltos20261226
+Priority: optional
+Section: misc
+Maintainer: vlT
+Depends: vltos-quickshell, fonts-inter, libglib2.0-bin, mutter-common-bin, pciutils
+Filename: pool/vltos-monitor/vltos-monitor_0.1.0~vltos20261226_all.deb
+Size: 8520
+MD5sum: 69fe41448005f2ee9ceaec5c5e78a43c
+SHA1: 175fa28ee7d61c399f1ce93e56e9c9a36ab962e2
+SHA256: bdaea132041527727b3e3462b2d02b115dee096da3429beac6cae5a47db27c7b
+SHA512: 816230f679924d36ad0e1f26fab8ed9a35c8e6154fd0a3a91dfd2d08cb64480af61140b650e350a91ed45a1c6a4f3bc891d25397b95d7b5569bea013d88bd749
+Description: vltOS System Monitor
+ Quickshell page with processor, memory and disk usage and system details.
+
+Package: vltos-quickshell
+Architecture: amd64
+Version: 0.3.2-1~vltos20261223
+Priority: optional
+Section: x11
+Maintainer: vlT <noreply@vltos.local>
+Provides: quickshell
+Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.109), libegl1, libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libjemalloc2 (>= 5.3.0), libopengl0, libpam0g (>= 1.4.0), libpipewire-0.3-0t64 (>= 0.3.1), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libxcb1, qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-wayland, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-effects, hicolor-icon-theme
+Conflicts: quickshell
+Replaces: quickshell
+Filename: pool/vltos-quickshell/vltos-quickshell_0.3.2-1~vltos20261223_amd64.deb
+Size: 1739380
+MD5sum: 01d3cd4c1630116d3cdcd564f3559a22
+SHA1: 50f41959cf33d73ba80c2ada4d0058681e22fd1c
+SHA256: 3ecf3284b63b94e632c828266c6929ef8fb5f8e8e191005b277ae05f6b213025
+SHA512: f022dde45b18fd79649e4e359bc4d5f548294dfba0941f27a2929167d0b95f9841b492089655b8a7110ca5a1e98086a179bb2902321a334af4f14ffe0ea56a22
+Description: Quickshell for vltOS
+ Quickshell 0.3.2 compilato da sorgente per vltOS.
+
+Package: vltos-release
+Architecture: all
+Version: 0.1.0~vltos20261229
+Priority: optional
+Section: misc
+Maintainer: vlT <noreply@vltos.local>
+Filename: pool/vltos-release/vltos-release_0.1.0~vltos20261229_all.deb
+Size: 4640
+MD5sum: cef4dd94cd1f57e7cddc2dd020ccc9bb
+SHA1: d4fe7c70c2d980469d44418963153298cc893509
+SHA256: 84151e695d32550da3174245d248401bcfb7be8b8e835cdd0e8be3c38a6a0519
+SHA512: f4d792b657985a5f8852935e2534947cc44e1d61bfadc2a4c8c76c10a6f7e545aaf80f4fa1e65febd100b4c1da6e4f4bfd8d69f19ccdcd2473173564e563867f
+Description: vltOS identity
+ Nome, versione, logo, repository e impostazioni di avvio di vltOS su base Debian.
+
+Package: vltos-shell
+Architecture: all
+Version: 0.1.0~vltos20261226
+Priority: optional
+Section: misc
+Maintainer: vlT
+Depends: gnome-shell (>= 51~), gnome-shell (<< 52~), vltos-boot, vltos-release, vltos-quickshell, gjs, gir1.2-adw-1, gir1.2-soup-3.0, dconf-gsettings-backend, dconf-cli, iproute2
+Filename: pool/vltos-shell/vltos-shell_0.1.0~vltos20261226_all.deb
+Size: 2797896
+MD5sum: 62d88d508995edb69fc467d00aacceb1
+SHA1: 07645100f667329fa01ff899479f59e15a3e149a
+SHA256: c1e9c9be30532864cc18d3ca52fe9b9083fa7ceb0e4f4e352b05a32e3bdb95f4
+SHA512: 4f82a5cd5a39e21af7126f912aaeac79e0cc29178f65b8a4dd3b71f486f9c684de496186d1ec6b3999a29a32ad277cc4493c1a32f2081c7721f31739abb0898d
+Description: vltOS changes to GNOME Shell
+ vltOS Shell: a single extension with the blurred notch top bar and the
+ animated vltOS logo on the login and lock screens.
+
+Package: vltos-terminal
+Architecture: all
+Version: 0.1.0~vltos20261225
+Priority: optional
+Section: misc
+Maintainer: vlT
+Depends: kitty, yaru-theme-icon, fonts-noto-color-emoji
+Filename: pool/vltos-terminal/vltos-terminal_0.1.0~vltos20261225_all.deb
+Size: 1948
+MD5sum: 26e7f274b8bc1ee666aa668576a9f220
+SHA1: 66cba5b9bb35a7fd4b0e0e365db24de6011a08e1
+SHA256: 04721fec7934dd97441b76b5dbaf430a5717aae8090f92e4dddda60035c5f8d6
+SHA512: 0c4dbe6533629c81de22ca3502634499cf7fc6af3c89da0fa677597ba82140f902c68f82c449e0bd1edfb0f629e03469e91dbae1acd66979728f6ba3952af5ba
+Description: vltOS terminal
+ kitty as the default terminal, with the vltOS configuration and the Yaru
+ terminal icon.
+
+Package: vltos-theming
+Architecture: all
+Version: 0.1.0~vltos20261224
+Priority: optional
+Section: x11
+Maintainer: vlT <noreply@vltos.local>
+Depends: vltos-yaru, vltos-wallpapers, vltos-release, yaru-theme-gtk, yaru-theme-icon, yaru-theme-sound, yaru-theme-gnome-shell, adwaita-icon-theme, librsvg2-common, qt6-gtk-platformtheme, qt5-gtk-platformtheme, xdg-desktop-portal-gnome, xdg-desktop-portal-gtk, gsettings-desktop-schemas, dconf-gsettings-backend, libglib2.0-bin, fonts-inter, fontconfig
+Filename: pool/vltos-theming/vltos-theming_0.1.0~vltos20261224_all.deb
+Size: 3524
+MD5sum: b5c841b60255641d8792fcf7fe9ab7f4
+SHA1: d6ec71f8024b3a75cab9034a6fe9d1e267501205
+SHA256: 5ffb30851ea726d1610feb6fea2ac6947bd9bd2c106e09bf468ed7d4c3f7fc71
+SHA512: 53d93b2146554905560db707e65f36659c6c6139b390e35fc30221ac3c98c4f846a961962209d76516b4fd191dbe7ee13821670c1155e4eb9591fc13cf904b92
+Description: vltOS theming
+ Impostazioni predefinite di GNOME per vltOS: tema Yaru per GTK, Qt, icone e shell, sincronizzato con lo stile chiaro o scuro e con il colore di accento.
+
+Package: vltos-updates
+Architecture: all
+Version: 0.1.0~vltos20261229
+Priority: optional
+Section: admin
+Maintainer: vlT
+Depends: vltos-quickshell, fonts-inter, libglib2.0-bin, pkexec, polkitd
+Filename: pool/vltos-updates/vltos-updates_0.1.0~vltos20261229_all.deb
+Size: 8604
+MD5sum: 9e85fbb47e6bf218b34ac15288f6cb6f
+SHA1: 9e462d512cc3ed6076b1134f3ec2bf9993460d75
+SHA256: 62776b8dddddb4bf74ea0d8abf71a57b532a00b2dfc2ca1dc9209e9d4d3d1c76
+SHA512: 578fccf699c4af1ff1ddbd957c0858fcc865ca2ecccd0dd37a56edd4e1a1ac4aa13876d31ddcf2191868f377ce2a74facc5ae7bd5238a78a59ce21c4756a7b09
+Description: vltOS Updates
+ Quickshell application that updates the Debian base without touching the
+ version-bound components of vltOS (Qt, GNOME Shell, Mutter, Settings,
+ Casilda).
+
+Package: vltos-wallpapers
+Architecture: all
+Version: 0.1.0~vltos20261224
+Priority: optional
+Section: x11
+Maintainer: vlT <noreply@vltos.local>
+Conflicts: gnome-backgrounds
+Filename: pool/vltos-wallpapers/vltos-wallpapers_0.1.0~vltos20261224_all.deb
+Size: 22148824
+MD5sum: 0f5e73fef820064582759e0c9bb0011e
+SHA1: d918095a17bef0e8d89ffcd6e2e40b505dc8460a
+SHA256: c65ff3405942b9a93e96973af1ded334a2bff8a92daca2aeccbe5c34ab3316b6
+SHA512: 609ff4a0b8d441860e89e8b845c2cbaf43c0610a988a6abd702d2f122e2512667fc5dab12fb05b2c14bc05aa4e9b34660078c103b18e25fccbe95c2300088344
+Description: vltOS wallpapers
+ Sfondi di vltOS, visibili nelle Impostazioni di GNOME.
+
+Package: vltos-yaru
+Architecture: all
+Version: 25.10.3-3+vltos20261223
+Priority: optional
+Section: x11
+Maintainer: vlT <noreply@vltos.local>
+Depends: yaru-theme-gtk, yaru-theme-icon, yaru-theme-gnome-shell
+Filename: pool/vltos-yaru/vltos-yaru_25.10.3-3+vltos20261223_all.deb
+Size: 1083772
+MD5sum: 4d9e39fedc61526861f504178161d42f
+SHA1: f936e6e4cd2fde8ba152b0465245502437ca74ad
+SHA256: aeadca4ba6fbccc1b77e7eea46589539afbb210eff1522d0264a4f55f981b433
+SHA512: 964177818d28c2603fe2229f7f3693e29eb951b1c140928cc3d3f3305a3d3e5659714bfe4ffd794100aeda79cf562c96c83fc258d46374c469831b61c9d3c85e
+Description: Yaru neutral for vltOS
+ Variante senza colore di accento di Yaru per GTK, shell di GNOME e cartelle,
+

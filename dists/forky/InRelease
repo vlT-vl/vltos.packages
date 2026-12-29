@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: forky
+Components: main
+Date: Tue, 29 Dec 2026 16:31:55 +0000
+Label: vltOS
+Origin: vltOS
+Suite: forky
+MD5Sum:
+ 60bed6367337ee82aa3031c2cd059027            13094 main/binary-amd64/Packages
+ 8e92cc07f9e88f64d079bef0f6e05426             5300 main/binary-amd64/Packages.gz
+SHA1:
+ bcaed787d451f8340fee163626b4ea0f79343743            13094 main/binary-amd64/Packages
+ 9a9c0bc84e57bd49b8c5f47b26378ebcb499be36             5300 main/binary-amd64/Packages.gz
+SHA256:
+ 641c7e702fa0aeaf67db8856a8233b42989d2cc716eee2589d05756604b8fa34            13094 main/binary-amd64/Packages
+ f5ad3932aa735368ded8a361fb6e7f2502064cc3355062b143392ff5bb83f89a             5300 main/binary-amd64/Packages.gz
+SHA512:
+ e0ab816c0a0723a790b30b795b33628f3b83ad42847608a6ab5683d0f459b031598a50b829ff646058e5c408602334e441b3f37442548ec2072ca4ee3a8b28e9            13094 main/binary-amd64/Packages
+ 0151a5a9c791b0fe6bd93376479cd625a2fc18f6d90fe57781d2c2ad6752e54dd63777ae4806ba19b3008dd4e9e182bee382162129d5db4d41d8c9d43485c427             5300 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE6qSDCPf2BrvaWhsetcYFgziLuLQFAmsz4HsACgkQtcYFgziL
+uLTDHA//XAT+apWiFnb3JYPwaFeKOIujQ/yrp48nTJ4bEfYjuy4fZAxbc9PwfTMV
+wTwt9TbWGOCJuh+Yivcp/3G1hzdxrZ72e1LP9Exu/p4wkUJf60Ki2GTy7qQnJ+PV
+PuNYj/TBJAF98lCRMoXdG/4NfljzhALvlzKhUc7FXCPYn0X57dItG0oFvXA67PLU
+wgc2zy+9pZEFDC/5j8Bp5EWivNm3wyyyUMNUiMiaA33xG0FCDA8NZVbwfrmHSW5E
+wlA3uHP/V3d+knFS2EHaNVoiUfSh5x3bB/eJuMjoUjMY801Y35v4FhZNo9SEYpCo
+HCbe4y7I8OhF43SfCVOl+utyM9OuqEf9LwVMToLKwZ0NNFYru9iaQ54wLLlTcKLG
+unA5ctGf9TwgYf8y4Hg5IQnmmukKp1j6gn6pQdORxQNkcLIcdI4eznuEp7JegR5i
+TSl06WANOKUo76/AlO7dlaSWqLLLDkAUVxLIDbAQCNU6Z+MVtP6OvzZPwRWe9A6f
+pZx1By1emXC/0opYC+c0EHmIzZ3p3vqqNl34/Z0ozrYX7dPJUg5q0+5Uz5f5XzhQ
+Kdmns9ifc95Q+Zr7nknL9yMGtwImooVTEVnWiOE+gO6HDTf/9pC/5uDzYrOh/wDv
+KGS8thHIjKDP5ND/TWIL63/UcbMa8Cwpqg7kVWW3EZOQeyvSiOo=
+=83+Q
+-----END PGP SIGNATURE-----
