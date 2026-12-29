@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64
 Codename: forky
 Components: main
-Date: Tue, 29 Dec 2026 16:36:04 +0000
+Date: Tue, 29 Dec 2026 18:29:25 +0000
 Label: vltOS
 Origin: vltOS
 Suite: forky
 MD5Sum:
- 5f47b157a57a3ad6d2d17b30b85790c6            13104 main/binary-amd64/Packages
- 8502cfc13672dd72c9b4d0c30d6d2349             5312 main/binary-amd64/Packages.gz
+ af2624a32c4b306f6901680dfb9d2b2f            13114 main/binary-amd64/Packages
+ 8833969d86aac85181a033dd857281b7             5323 main/binary-amd64/Packages.gz
 SHA1:
- 431184c537bbc98eb35e090671ff72f8d552f397            13104 main/binary-amd64/Packages
- 66e479ac5a7d9c64b39d774f3a7f221cc9060bc3             5312 main/binary-amd64/Packages.gz
+ d9990f29f5575329ffe238e264ed54fc3d4590bd            13114 main/binary-amd64/Packages
+ 55c6cbb99e7a31c4469598961293dde3c8c47a61             5323 main/binary-amd64/Packages.gz
 SHA256:
- 411165be82b47b538951f143ae3094ce52a8e2052319bcb7da91b357935902d2            13104 main/binary-amd64/Packages
- 0dcd967b6ec7ea3b383601c88f9eace8b5db522c56cba01f514e7f0a090199c5             5312 main/binary-amd64/Packages.gz
+ 9e67facffb80c0742df48402d0a61510ce91d0519bcc69565b7cd8a957ec516f            13114 main/binary-amd64/Packages
+ 1e57397b38cc6ec5123c3cf947e35ec2b37d7b9c46098227f0c01b06ce590070             5323 main/binary-amd64/Packages.gz
 SHA512:
- c391b8076aa6f4a7299d73958eda2c2d6285ce14800ca95a19b94274c6bfa29cc2813f5e3b5b04cdcb7ddfe03dd75ccd79225abfaad9d16e22a61711062419bb            13104 main/binary-amd64/Packages
- 45a47cb608d2135070df6e315663abf66a56f12c95f8462e6eb3772c4654a1ee39d81f9b589fbf5530b0f3b9e8638d05d7753c88cd756bc34ab816367f82c681             5312 main/binary-amd64/Packages.gz
+ 68ad3367874a2429755a22f3cfafb805b6ac7b23c4cabb718f1bdf8dc776754633d71e55a1659a9438ccea1288b23a9778ff46d19c52ca34d46253706ddf3e6b            13114 main/binary-amd64/Packages
+ 2de73b433150e22968aa1dce520f278badf82c220c80babac50b121b004959fffda8b41e83421c7e22f75368ce815a823ad0b798458e17eccf51245e63c4bf4a             5323 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE6qSDCPf2BrvaWhsetcYFgziLuLQFAmsz4XQACgkQtcYFgziL
-uLS0nA//VdJ/NVZsFcSrd2xO5O7guQL3GyfqHLAtpS1REDUxZGXPoJxCkGp2bxkx
-RowstjX0qfEZft7Wz/SVOJx1Z6DHczKsPV39BZRhaHzItY9ph92NWR1uYylV5+jk
-lPSc6YYKcZnm151gZlgZoGa2dk67WEFpUrh8OQ/qAoqXeMIUxaDKCVaHShIYI2ft
-vIMRuJq3VTixWv3kzXrjYeHD3SxXAiUzuiwwYlMKhuPJmGALx1MqqFZD6ETynYzh
-lNV6FRhZPM+vWV2FutuEm2Av2yHOhZtdRHSv2gKvqsLuynm+i+yks2PUqhm8YUBS
-bOpKPuL18KNRtXqGafNDYBpKde7rIJ7df36NHYLnrJuGRvyXud7ef3Wzz3Gmsdrh
-u1dC91r7q8SQDJp+7cu06W+V/eMn+kNqwdfizmJ5raeW7fSAvMiRiLG/XQv/UfHc
-klM4vBlZV6Dta9uFBH0k5GFQcgpUL7syJJylfddjSR2IFAc3zr+VL3ZzB1lzOpE6
-qOAXaq9DMEzBjdxnz4ldwvpCsmTRNLVBHPjGSzKfeSMXWTEJ1JYbsun3xGe/aqzp
-vTZoR+wRxaRs87ZcLP72VBfH30/TZSsc6hhvK9NoML7Rx6JAzs2p5Hv5hiwfrxM/
-5RlZexfBh6h1bJa/aD5TNVq5l1Sxcd448jv0OkxPLKWR91mwxYo=
-=yNnW
+iQIzBAEBCgAdFiEE6qSDCPf2BrvaWhsetcYFgziLuLQFAmsz/AUACgkQtcYFgziL
+uLTTXg//Uqx5KFm8RF347nnbtn1FvSbAe9XUEUzdj+TZRF0LtDCqylswzzkzB7ew
+oD+iqFG4Eilt1JWxAMMeOzKTsTfrAdXFI9W3hLwh0fBuWQJDJ3ttZ53Ep0cH1RDW
+qT09eNcQk9U2NxsQIu9cYCA3a6SLoHe1rXinhDjlkY1ot+H9npZHjSokh+EKW5Xo
+hXWEKk4qM3noK5Zc4mT0BMo/3BLlz5w9niwkyfDefrcf1piAOWsgOnD6QAIcyplO
+SP1NO5so8oWIBxpNMvwLkIWtZ5tjh7Du3E5gT2ry2MTVI6I1Wa+yoKCco3rkT84Q
+G4saTfqS5D4k5kfEXSQthXTT8CdNc/yjQ3WUmOlVCxCDytA/lFtxUEVIezLhgSIV
+WidJGMnHdvrUgtdZDAYRrYIIv6unR4ZJOwLt27+WWRjVcoTO0cwp6NyZUIwYfr+e
+0MVKLfcIMN96fJT0HSHi2O91rZS5OtNkJZk7EPsJV44GErFIMKM9aOy1BYOwxPNl
+pKpapac8fFIPvG1ne0vQOWAmvdnAD9oUf4drSeqN1KT64+wK6uIlXqjaxXO4RGwj
+JnQP6krp1Z9kaonUOQv0V+DoZ2dppzMqvw33Lp28GW+7j/lepqlXD/kMQLHTkEn1
+vvuJGDdSJR+VeVGAQAUGUXWUzCJk90DA11JrDVuy8NyKgW3yQoM=
+=BLf2
 -----END PGP SIGNATURE-----

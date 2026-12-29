@@ -184,17 +184,17 @@ Description: vltOS theming
 
 Package: vltos-updates
 Architecture: all
-Version: 0.1.0~vltos20261229
+Version: 0.1.0~vltos20261229.1736
 Priority: optional
 Section: admin
 Maintainer: vlT
 Depends: vltos-quickshell, fonts-inter, libglib2.0-bin, pkexec, polkitd
-Filename: pool/vltos-updates/vltos-updates_0.1.0~vltos20261229_all.deb
-Size: 8604
-MD5sum: 9e85fbb47e6bf218b34ac15288f6cb6f
-SHA1: 9e462d512cc3ed6076b1134f3ec2bf9993460d75
-SHA256: 62776b8dddddb4bf74ea0d8abf71a57b532a00b2dfc2ca1dc9209e9d4d3d1c76
-SHA512: 578fccf699c4af1ff1ddbd957c0858fcc865ca2ecccd0dd37a56edd4e1a1ac4aa13876d31ddcf2191868f377ce2a74facc5ae7bd5238a78a59ce21c4756a7b09
+Filename: pool/vltos-updates/vltos-updates_0.1.0~vltos20261229.1736_all.deb
+Size: 8688
+MD5sum: fda4b7e48deb7ca97353581ecaae53d6
+SHA1: 8c242efddc8d77669a8d24a366e5664c451470ce
+SHA256: 30545b6ab8b9f5c087446efad73d5b96db13b104c973db85f7a1fc5b225901e5
+SHA512: 7f0dd9b797471a1f258097ae068067a4057063f4601b410c928df49cffb53437c89c053c802aaaa24990bb2e3e781786477e4eed43061553cb9e4ec1757b0490
 Description: vltOS Updates
  Quickshell application that updates the Debian base without touching the
  version-bound components of vltOS (Qt, GNOME Shell, Mutter, Settings,
